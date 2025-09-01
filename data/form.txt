@@ -1,0 +1,98 @@
+{
+  "topic": "Historia de América",
+  "questions": [
+    {
+      "id": "q-1",
+      "title": "¿En qué año comenzó la Primera Guerra Mundial?",
+      "description": "",
+      "allowMultiple": false,
+      "choices": [
+        {
+          "id": "q-1-c-1",
+          "text": "1914"
+        },
+        {
+          "id": "q-1-c-2",
+          "text": "1918"
+        },
+        {
+          "id": "q-1-c-3",
+          "text": "1939"
+        }
+      ],
+      "correctChoiceIds": [
+        "q-1-c-1"
+      ]
+    },
+    {
+      "id": "q-2",
+      "title": "Selecciona las colonias que se independizaron en 1810",
+      "description": "Puede haber más de una respuesta correcta.",
+      "allowMultiple": true,
+      "choices": [
+        {
+          "id": "q-2-c-1",
+          "text": "Venezuela"
+        },
+        {
+          "id": "q-2-c-2",
+          "text": "Argentina"
+        },
+        {
+          "id": "q-2-c-3",
+          "text": "Chile"
+        },
+        {
+          "id": "q-2-c-4",
+          "text": "Colombia"
+        }
+      ],
+      "correctChoiceIds": [
+        "q-2-c-1",
+        "q-2-c-4"
+      ]
+    },
+    {
+      "id": "q-3",
+      "title": "¿Quién fue Simón Bolívar?",
+      "description": "Elige la opción más adecuada.",
+      "allowMultiple": false,
+      "choices": [
+        {
+          "id": "q-3-c-1",
+          "text": "Un explorador europeo"
+        },
+        {
+          "id": "q-3-c-2",
+          "text": "Un líder de la independencia sudamericana"
+        },
+        {
+          "id": "q-3-c-3",
+          "text": "Un emperador azteca"
+        }
+      ],
+      "correctChoiceIds": [
+        "q-3-c-2"
+      ]
+    },
+    {
+      "id": "ec51d95f-bd2f-470b-ab77-bdce919f7116",
+      "title": "Hola",
+      "description": "",
+      "allowMultiple": false,
+      "choices": [
+        {
+          "id": "633a44df-6f30-42cc-9d23-176e04e36042",
+          "text": "xd"
+        },
+        {
+          "id": "343def20-d57e-4c07-b7df-bd6f9dc7f31d",
+          "text": "dx"
+        }
+      ],
+      "correctChoiceIds": [
+        "343def20-d57e-4c07-b7df-bd6f9dc7f31d"
+      ]
+    }
+  ]
+}
